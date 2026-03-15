@@ -2,6 +2,8 @@
 
 A research project exploring whether encoding tabular data as spatial interaction maps enables Vision Transformers (ViTs) to capture feature relationships better than standard tabular deep learning methods.
 
+<p align="center"> <img src="workflow.png" alt="Workflow" width="900" /> </p>
+
 **TL;DR:** The hypothesis was disproven. Interaction map ViTs consistently underperform FT-Transformers and tree-based methods, with the gap widening as feature dimensionality increases.
 
 ## Research Idea
