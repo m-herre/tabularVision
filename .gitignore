@@ -1,0 +1,10 @@
+catboost_info/
+.env
+__pycache__/
+*.pyc
+wandb/
+CLAUDE.local.md
+CLAUDE.md
+slurm_logs/
+data/
+*.sh
